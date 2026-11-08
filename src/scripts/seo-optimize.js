@@ -26,7 +26,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const { RETIRED } = require('./quality/retired');
 const { normalizeTrust, normalizeRecord, fixClaims, removeAll, elementHtml } = require('./quality/trust');
-const { isPruned, applyNoindex } = require('./quality/noindex');
+const { isPruned, applyNoindex, applyIndex } = require('./quality/noindex');
 const { applyMethodology } = require('./quality/methodology');
 const SITE = 'https://insurancebhaiya.com';
 const DRY = process.argv.includes('--dry');
@@ -494,6 +494,12 @@ const GLOSSARY_TITLES = {
 };
 
 const QA_TITLES = {
+  // page-1/2 rankings with no clicks in the Sep-Nov 2026 GSC export: titles now answer the searched question
+  'does-renters-insurance-cover-firearms': 'Does Renters Insurance Cover Guns? Theft Limits & Riders',
+  'are-car-insurance-companies-open-on-saturdays': 'Are Car Insurance Companies Open on Weekends?',
+  'does-motorcycle-insurance-cover-theft': 'Does Motorcycle Insurance Cover Theft? Only With Comprehensive',
+  'does-renters-insurance-cover-mold': 'Does Renters Insurance Cover Mold Damage? When It Pays',
+  'how-long-does-an-accident-stay-on-your-insurance': 'How Long Does an At-Fault Accident Stay on Your Insurance?',
   'best-rate-on-car-insurance': 'Best Rate on Car Insurance: What Actually Lowers Your Price',
   'car-insurance-lawyer': 'Car Insurance Lawyer: When You Actually Need One',
   'essentia-insurance': "Essentia Insurance: Hagerty's Classic Car Insurer Explained",
@@ -578,7 +584,8 @@ const PAGES = FILES.map(f => ({ file: f, url: urlOf(f), section: urlOf(f).split(
   .filter(p => {
     const head = fs.readFileSync(p.file, 'utf8').slice(0, 2000);
     if (/http-equiv="refresh"/.test(head)) return false;
-    return isPruned(p.url) || !/<meta name="robots" content="noindex/.test(head);
+    // content sections are always maintained: their index/noindex state comes from quality/noindex.js
+    return CONTENT_SECTIONS.includes(p.section) || !/<meta name="robots" content="noindex/.test(head);
   });
 const INDEXABLE = PAGES.filter(p => !isPruned(p.url));
 const assetHash = f => require('crypto').createHash('sha1').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 10);
@@ -940,7 +947,7 @@ for (const page of PAGES) {
   h = removeAll(h, /<(?:div|article|li) class="(?:qa-paa-card|qa-card|apple-card|apple-card apple-article-card|qa-sidebar-related-item)"/,
     (s, i) => !isRetired((elementHtml(s, i).match(/href="([^"]+)"/) || [])[1]));
   h = normalizeTrust(h, { canonical: SITE + url });
-  if (isPruned(url)) h = applyNoindex(h);
+  h = isPruned(url) ? applyNoindex(h) : applyIndex(h);
   h = applyMethodology(h, url);
 
   // --- 1. href normalization / repair ---
@@ -1257,7 +1264,7 @@ if (!DRY) {
   const llmsPath = path.join(ROOT, 'llms.txt');
   const head = fs.readFileSync(llmsPath, 'utf8').split('\n## Content Index')[0].trimEnd();
   const sections = [
-    ['learn', 'Guides (Learn)'], ['compare', 'Side-by-Side Comparisons'],
+    ['learn', 'Guides (Learn)'], ['compare', 'Side-by-Side Comparisons'], ['qa', 'Questions & Answers'],
     ['scenarios', 'Real-World Case Studies (Scenarios)'], ['glossary', 'Glossary of Insurance Terms'], ['insurance', 'Insurance Category Hubs'],
   ];
   let body = `\n\n## Content Index\nEvery published page, grouped by type. Each line: title, canonical URL, one-sentence summary.\n`;
