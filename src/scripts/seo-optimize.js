@@ -1199,10 +1199,11 @@ function mirrorInto(record, links, fields) {
   return n;
 }
 function fixJsonLinks(obj) {
-  // repair markdown links to missing pages inside JSON text
-  const s = JSON.stringify(obj).replace(/\]\((\/[^)\s"]*)\)/g, (m, href) => {
+  // repair markdown links inside JSON text; links to pages that no longer exist become plain text
+  // (Google reads URLs out of JSON files, so a dead link here keeps a removed page in its 404 report)
+  const s = JSON.stringify(obj).replace(/\[([^\[\]]*)\]\((\/[^)\s"]*)\)/g, (m, text, href) => {
     const n = resolveHref(href);
-    return n ? `](${n})` : m;
+    return n ? `[${text}](${n})` : text;
   });
   return JSON.parse(s);
 }
@@ -1215,7 +1216,7 @@ if (!DRY) {
     const f = path.join(dir, name);
     if (`/learn/${name.slice(0, -5)}/` in RETIRED) { fs.rmSync(f); continue; }
     const raw = fs.readFileSync(f, 'utf8');
-    const next = JSON.stringify(normalizeRecord(JSON.parse(raw)), null, 2) + (raw.endsWith('\n') ? '\n' : '');
+    const next = JSON.stringify(fixJsonLinks(normalizeRecord(JSON.parse(raw))), null, 2) + (raw.endsWith('\n') ? '\n' : '');
     if (next !== raw) fs.writeFileSync(f, next);
   }
 }

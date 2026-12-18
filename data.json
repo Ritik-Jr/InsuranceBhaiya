@@ -2929,7 +2929,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "**Go to specialists early.** UK comparison sites often return no quotes for DR10 drivers. Specialist brokers (see our [Adrian Flux](/qa/my-adrian-flux/) explainer) and US non-standard insurers are built for this market. Our [agent vs broker vs insurer](/learn/agent-vs-broker-vs-insurer/) guide explains who works for you.",
+            "**Go to specialists early.** UK comparison sites often return no quotes for DR10 drivers. Specialist brokers (see our Adrian Flux explainer) and US non-standard insurers are built for this market. Our [agent vs broker vs insurer](/learn/agent-vs-broker-vs-insurer/) guide explains who works for you.",
             "**Know your dates.** Diarize when each conviction becomes spent in the UK, or drops off your rating in the US, and re-quote that month.",
             "**Never let cover lapse.** A gap in cover counts as a new risk factor, and in the US it restarts SR-22 problems. See [what happens when insurance expires](/learn/what-happens-when-insurance-expires/).",
             "**Raise the excess or deductible sensibly.** Model the trade-off with the [Car Insurance Deductible Calculator](/car-insurance-deductible-calculator/) and read [what is an excess](/learn/what-is-an-excess/).",
@@ -15011,7 +15011,7 @@
         },
         {
           "type": "paragraph",
-          "text": "An insurance agency sells and services policies on behalf of one or more underwriting carriers without taking on the underwriting risk itself — that risk sits with the carrier, not the agency. A **captive agency** represents a single carrier (like a State Farm or [Allstate](/qa/allstate-home-insurance-quote/) exclusive agent); an **independent agency** represents multiple carriers and shops a client's risk across them. If you're evaluating whether a specific company is a legitimate carrier versus an agency that merely places business, our companion guide on [how to verify any insurance company's legitimacy](/learn/insurance-company-reviews-is-brand-insurance-legit/) walks through that exact distinction in more detail."
+          "text": "An insurance agency sells and services policies on behalf of one or more underwriting carriers without taking on the underwriting risk itself — that risk sits with the carrier, not the agency. A **captive agency** represents a single carrier (like a State Farm or Allstate exclusive agent); an **independent agency** represents multiple carriers and shops a client's risk across them. If you're evaluating whether a specific company is a legitimate carrier versus an agency that merely places business, our companion guide on [how to verify any insurance company's legitimacy](/learn/insurance-company-reviews-is-brand-insurance-legit/) walks through that exact distinction in more detail."
         },
         {
           "type": "heading",
@@ -15293,8 +15293,8 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "**Dairyland Insurance** — A genuine underwriting carrier: the non-standard auto, motorcycle, and off-road brand of Sentry Insurance Group, holding an A+ (Superior) AM Best rating despite a higher-than-average NAIC complaint index. See [how to actually reach Dairyland, and why third-party phone number pages are often wrong](/qa/dairyland-insurance-phone-number/).",
-            "**Allstate** — One of the largest U.S. insurers, unquestionably licensed and rated nationwide; the real question people searching \"Allstate home insurance quote\" usually have is what changes an online estimate before it's bound. See [how Allstate actually prices a homeowners quote](/qa/allstate-home-insurance-quote/).",
+            "**Dairyland Insurance** — A genuine underwriting carrier: the non-standard auto, motorcycle, and off-road brand of Sentry Insurance Group, holding an A+ (Superior) AM Best rating despite a higher-than-average NAIC complaint index. See how to actually reach Dairyland, and why third-party phone number pages are often wrong.",
+            "**Allstate** — One of the largest U.S. insurers, unquestionably licensed and rated nationwide; the real question people searching \"Allstate home insurance quote\" usually have is what changes an online estimate before it's bound. See how Allstate actually prices a homeowners quote.",
             "**Amigo Insurance** — Not one company at all: at least three unrelated businesses (a Mexico-travel auto insurer, a Midwest independent agency, and various local Houston-area shops) use variations of this name. See [how to figure out which \"Amigo\" you actually mean](/qa/what-is-amigo-insurance/).",
             "**Amtex Auto Insurance** — A 25-year-old Texas independent agency, not a carrier, with 85+ locations statewide shopping across roughly 30 partner insurers. See [what kind of company Amtex really is](/qa/amtex-auto-insurance/).",
             "**Puffin Travel Insurance** — A UK, FCA-regulated travel and pet insurer whose policies are actually underwritten by AXA-group and Great Lakes Insurance entities, not Puffin itself. See [who really pays a Puffin claim, and where the coverage caps sit](/qa/is-puffin-travel-insurance-legit/).",
@@ -15341,17 +15341,17 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "**Haven Insurance** — A genuine, Gibraltar-registered, ICO-listed UK motor insurer, though its own \"contact number\" is frequently misreported by third-party sites. See [how to actually reach Haven](/qa/haven-insurance-contact-number/).",
-            "**Erie Insurance** — A real, A+ AM Best-rated regional carrier that sells exclusively through independent agents — there's no direct online quote. See [how to get an Erie quote the right way](/qa/quote-erie-insurance/).",
-            "**Plymouth Rock Assurance** — A genuine Northeast regional group (A- Excellent, positive outlook) offering online, phone, and agent quote channels. See [how a Plymouth Rock quote actually works](/qa/plymouth-rock-insurance-quote/).",
+            "**Haven Insurance** — A genuine, Gibraltar-registered, ICO-listed UK motor insurer, though its own \"contact number\" is frequently misreported by third-party sites. See how to actually reach Haven.",
+            "**Erie Insurance** — A real, A+ AM Best-rated regional carrier that sells exclusively through independent agents — there's no direct online quote. See how to get an Erie quote the right way.",
+            "**Plymouth Rock Assurance** — A genuine Northeast regional group (A- Excellent, positive outlook) offering online, phone, and agent quote channels. See how a Plymouth Rock quote actually works.",
             "**New York Marine and General Insurance Company** — A real, licensed specialty marine/aviation commercial insurer under ProSight Specialty Insurance Group, frequently and wrongly conflated with NYCM. See [what this company actually underwrites](/qa/new-york-marine-and-general-insurance-company/).",
             "**NYCM (New York Central Mutual)** — A separate, well-regarded New York-only personal-lines mutual insurer (A Excellent, low complaint index) with no relation to New York Marine and General. See [our full answer on whether NYCM is a good company](/qa/is-nycm-a-good-insurance-company/).",
             "**NYAIP** — Not a company at all, but New York's state-mandated assigned-risk plan for drivers rejected by the voluntary market. See [how NYAIP assignment actually works](/qa/nyaip/).",
-            "**Adrian Flux** — A genuine 50-year-old UK specialist motor insurance broker, with mixed claims/cancellation reviews worth knowing before you buy. See [what \"My Adrian Flux\" actually is](/qa/my-adrian-flux/).",
+            "**Adrian Flux** — A genuine 50-year-old UK specialist motor insurance broker, with mixed claims/cancellation reviews worth knowing before you buy. See what \"My Adrian Flux\" actually is.",
             "**QuoteLab** — Not an insurer at all, but a lead-generation technology platform that can route one quote request to several partners. See [what QuoteLab actually does with your information](/qa/what-is-quotelab/).",
             "**The Responsive Auto Insurance Company** — A real Michigan-focused, agent-only non-standard insurer, buried under a wave of vague AI-generated content-farm search results. See [how to separate the real company from the noise](/qa/the-responsive-auto-insurance/).",
             "**Essentia Insurance** — The real underwriting carrier (owned by Markel) behind every Hagerty classic car and boat policy. See [how the Essentia/Hagerty relationship works](/qa/is-essentia-insurance-legit/).",
-            "**Health Plus** — Not one organization but two unrelated, long-since-acquired Medicaid plans (New York and Michigan), which is why an old \"Health Plus\" phone number almost never works anymore. See [how to actually find current contact information](/qa/health-plus-telephone-number/).",
+            "**Health Plus** — Not one organization but two unrelated, long-since-acquired Medicaid plans (New York and Michigan), which is why an old \"Health Plus\" phone number almost never works anymore. See how to actually find current contact information.",
             "**CAIC (California Automobile Insurance Company)** — A real, licensed Mercury General Corporation subsidiary writing both auto and property insurance in California. See [what CAIC actually is](/qa/caic-insurance/).",
             "**AccuSure Insurance** — A real, multi-state independent agency, not a single carrier — the same distinction covered for Amtex and Open Care. See [what AccuSure actually does](/learn/accusure-insurance/)."
           ]
@@ -20023,7 +20023,7 @@
       "title": "Agent-Only vs. Multi-Channel Regional Auto Insurers",
       "subtitle": "Distribution model differences between regional insurers sold only through agents and those offering online, phone, and agent channels.",
       "category": "Car Insurance",
-      "decisionSummary": "If you want quote flexibility and self-service claims, a multi-channel insurer like [Plymouth Rock](/qa/plymouth-rock-insurance-quote/) or [Dairyland](/qa/dairyland-insurance-phone-number/) fits better. If you're already in Erie or NYCM's footprint and want a dedicated [local agent](/qa/insurance-agencies-near-me-independent-vs-captive/), [Erie](/qa/quote-erie-insurance/) or [NYCM](/qa/is-nycm-a-good-insurance-company/) are strong, well-rated choices despite the agent-only requirement. Either way, verify your specific state's availability first with our [Car Insurance Coverage Calculator](/car-insurance-calculator/).",
+      "decisionSummary": "If you want quote flexibility and self-service claims, a multi-channel insurer like Plymouth Rock or Dairyland fits better. If you're already in Erie or NYCM's footprint and want a dedicated [local agent](/qa/insurance-agencies-near-me-independent-vs-captive/), Erie or [NYCM](/qa/is-nycm-a-good-insurance-company/) are strong, well-rated choices despite the agent-only requirement. Either way, verify your specific state's availability first with our [Car Insurance Coverage Calculator](/car-insurance-calculator/).",
       "options": {
         "optionA": "Agent-Only Insurers (e.g., Erie, NYCM)",
         "optionB": "Multi-Channel Insurers (e.g., Dairyland, Plymouth Rock)"
@@ -20066,7 +20066,7 @@
       "title": "Independent Insurance Agency vs. Direct Online Insurer",
       "subtitle": "Compare buying insurance through an independent agency versus a direct online insurer on price, service speed, and control.",
       "category": "Insurance Basics",
-      "decisionSummary": "For straightforward personal auto or renters coverage, a direct online insurer is usually faster and can be cheaper. For commercial insurance, specialty vehicles, or high-value homes, an independent agency like [Amtex](/qa/amtex-auto-insurance/) or [Adrian Flux](/qa/my-adrian-flux/) can shop multiple carriers on your behalf — see [how to sell commercial insurance](/qa/how-to-sell-commercial-insurance/) for the agency side of this relationship.",
+      "decisionSummary": "For straightforward personal auto or renters coverage, a direct online insurer is usually faster and can be cheaper. For commercial insurance, specialty vehicles, or high-value homes, an independent agency like [Amtex](/qa/amtex-auto-insurance/) or Adrian Flux can shop multiple carriers on your behalf — see [how to sell commercial insurance](/qa/how-to-sell-commercial-insurance/) for the agency side of this relationship.",
       "options": {
         "optionA": "Independent Insurance Agency",
         "optionB": "Direct Online Insurer"
@@ -24150,7 +24150,7 @@
       "avatarBg": "#dbeafe",
       "situation": "Marketing coordinator rear-ended in stopped traffic. Carries a standard full-coverage auto policy and needed to report a claim quickly to arrange a rental car and repair estimate.",
       "coreQuestion": "I searched online for my insurer's claims number after an accident, called a third-party site's listing, and it was disconnected — how do I avoid losing time reporting a claim?",
-      "scoutTake": "Third-party 'contact number' aggregator sites are frequently outdated or scraped, not verified against the insurer's own current records — this cost Megan 45 minutes she didn't need to lose. Always go to your insurer's own site or your ID card first. See our breakdowns on [Dairyland's real contact channels](/qa/dairyland-insurance-phone-number/) and [Haven's contact number](/qa/haven-insurance-contact-number/), and run an [8-Point Policy Health Check](/policy-check/) before you ever need to make this call.",
+      "scoutTake": "Third-party 'contact number' aggregator sites are frequently outdated or scraped, not verified against the insurer's own current records — this cost Megan 45 minutes she didn't need to lose. Always go to your insurer's own site or your ID card first. See our breakdowns on Dairyland's real contact channels and Haven's contact number, and run an [8-Point Policy Health Check](/policy-check/) before you ever need to make this call.",
       "keyRisks": [
         "Delayed claim reporting can push back rental car authorization and repair scheduling by hours or days",
         "Third-party 'contact number' aggregator sites are frequently outdated or scraped, not verified against the insurer's own records",
@@ -24164,7 +24164,7 @@
       "estimatedMonthlyCost": "$140 - $190 / month",
       "relatedToolSlug": "car-insurance-calculator",
       "strategies": [
-        "Verify your insurer's claims number directly through their official site or app rather than a search-result aggregator — cross-check using our guide on [Dairyland's real contact channels](/qa/dairyland-insurance-phone-number/).",
+        "Verify your insurer's claims number directly through their official site or app rather than a search-result aggregator — cross-check using our guide on Dairyland's real contact channels.",
         "Confirm your coverage limits are adequate before you ever need to call, using our [Car Insurance Coverage Calculator](/car-insurance-calculator/).",
         "Run an [8-Point Policy Health Check](/policy-check/) annually so you already know your coverage and claims process before an accident happens."
       ]
@@ -24846,7 +24846,7 @@
       "estimatedMonthlyCost": "£105 - £150 / month (≈ £1,250 - £1,800 / year in year 1, falling as the DR10 ages)",
       "relatedToolSlug": "car-insurance-calculator",
       "strategies": [
-        "Use specialist brokers rather than comparison sites. Our [Adrian Flux](/qa/my-adrian-flux/) explainer shows how a specialist broker works, and [agent vs broker vs insurer](/learn/agent-vs-broker-vs-insurer/) explains who represents whom.",
+        "Use specialist brokers rather than comparison sites. Our Adrian Flux explainer shows how a specialist broker works, and [agent vs broker vs insurer](/learn/agent-vs-broker-vs-insurer/) explains who represents whom.",
         "Bring the Cat N repair invoices, before-and-after photos and a fresh MOT to every quote, and check whether his gap insurer accepts previously written-off cars ([gap insurance](/glossary/gap-insurance/)).",
         "Test voluntary excess levels with the [Car Insurance Deductible Calculator](/car-insurance-deductible-calculator/) and read [what is an excess](/learn/what-is-an-excess/). Keep the total excess within his emergency savings.",
         "If he ever moves to the US, there's no 'spent' concept: a DUI there brings [SR-22 insurance](/learn/sr-22-insurance/) filings, increases covered in [how much does car insurance go up after a DUI](/qa/how-much-does-car-insurance-go-up-after-a-dui/), [non-standard auto insurance](/glossary/non-standard-auto-insurance/) carriers and, as a last resort, an [assigned risk auto insurance plan](/qa/what-is-an-assigned-risk-auto-insurance-plan/).",
