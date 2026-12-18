@@ -165,8 +165,53 @@ const fixClaims = h => CLAIMS.reduce((s, [re, to]) => s.replace(re, to), h);
 // "Similar questions" cards: title + link only (the excerpts duplicated other pages' answers site-wide)
 const stripCardExcerpts = h => h.replace(/[ \t]*<p class="qa-paa-desc">[\s\S]*?<\/p>\r?\n?/g, '');
 
+// Invented examples must read as invented (Dec 2026 recovery pass). The publisher labels made-up stories
+// "Real-Life Case Incident & Precedent" with a "Judicial Outcome", and scenario personas "Case Study Analysis":
+// fabricated records presented as genuine on YMYL pages. Label them as hypothetical examples instead.
+const EXAMPLE_NOTE = '<p class="qa-example-note" style="margin: 0 0 10px; font-size: 0.8125rem; color: var(--color-secondary);">Hypothetical example for illustration only. It is not a real claim, customer or court case; your policy wording and state rules decide the actual outcome.</p>';
+const SCENARIO_NOTE = '<p class="scenario-disclosure" style="margin-top: 12px; font-size: 0.875rem; color: var(--color-secondary);"><strong>Illustrative scenario:</strong> this person and their numbers are fictional, written to show how coverage typically works. It is not a real customer story; check your own policy wording and state rules.</p>';
+// examples whose outcome paragraph switched to a different person (or item) half-way: [unique heading text, wrong, right]
+const EXAMPLE_FIXES = [
+  ['Marcus&#039;s Apartment Burglary', /\bLucas\b/g, 'Marcus'],
+  ['Jennifer Switches Auto Carriers Mid-Term', /\bCarlos(?=&#039;s)/g, 'Jennifer'],
+  ['Robert&#039;s Clean Record', /\bLisa(?=&#039;s)/g, 'Robert'],
+  ['Maya&#039;s Smashed Window', /\bJames(?=&#039;s)/g, 'Maya'],
+  ['Maya&#039;s Smashed Window', /stolen laptop and camera gear/g, 'stolen laptop and jacket'],
+];
+function fixInventedExamples(h) {
+  h = h
+    .replace(/<span>Real-Life Case Incident &amp; Precedent<\/span>/g, '<span>Illustrative Example</span>')
+    .replace(/(<span class="qa-precedent-badge">[\s\S]{0,400}?<span>)Precedent: /g, '$1Background: ')
+    .replace(/(<h3\b[^>]*>)Case Study: /g, '$1Example: ')
+    .replace(/<strong>Resolution &amp; Judicial Outcome:<\/strong>/g, '<strong>How it would typically play out:</strong>')
+    .replace(/Related Case Study Simulation:/g, 'Related scenario:')
+    // scenario pages
+    .replace(/(<span class="pill pill-accent"[^>]*>)Case Study Analysis(<\/span>)/g, '$1Illustrative Scenario$2');
+  // one note per example box, straight after its heading
+  h = h.replace(/[ \t]*<p class="qa-example-note"[^>]*>[\s\S]*?<\/p>\r?\n?/g, '');
+  for (let at = h.indexOf('<div class="qa-case-study-box"'); at >= 0; at = h.indexOf('<div class="qa-case-study-box"', at + 1)) {
+    const end = elementEnd(h, at), h3 = h.indexOf('</h3>', at);
+    if (end < 0 || h3 < 0 || h3 > end) continue;
+    h = h.slice(0, h3 + 5) + `\n              ${EXAMPLE_NOTE}` + h.slice(h3 + 5);
+  }
+  // scenario pages: disclosure under the lead paragraph
+  if (/>Illustrative Scenario<\/span>/.test(h) && !h.includes('class="scenario-disclosure"'))
+    h = h.replace(/(<p class="text-lead"[^>]*>[\s\S]*?<\/p>)/, `$1\n      ${SCENARIO_NOTE}`);
+  for (const [marker, wrong, right] of EXAMPLE_FIXES) {
+    const at = h.indexOf(marker);
+    if (at < 0) continue;
+    const box = h.lastIndexOf('<div class="qa-case-study-box"', at);
+    const end = box < 0 ? -1 : elementEnd(h, box);
+    if (end > at) h = h.slice(0, box) + h.slice(box, end).replace(wrong, right) + h.slice(end);
+  }
+  return h;
+}
+
+// Leftover search queries pasted into prose as "(does liability insurance cover theft)": keyword stuffing
+const stripQueryAsides = h => h.replace(/ \((?:does|do|is|are|can|how|what|why|when|should|will) [a-z0-9' -]*\binsurance\b[a-z0-9' -]*\)/g, '');
+
 function normalizeTrust(h, page = {}) {
-  return fixClaims(stripCardExcerpts(fixBylines(fixStructuredData(h, page))));
+  return stripQueryAsides(fixInventedExamples(fixClaims(stripCardExcerpts(fixBylines(fixStructuredData(h, page))))));
 }
 
 // JSON sources the publisher builds pages from
